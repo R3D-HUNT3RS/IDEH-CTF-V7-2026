@@ -1,6 +1,6 @@
 # IDEH-CTF-V7-2026
 
-This repository contains my IDEH CASA OSINT CTF write-up.
+This repository contains the IDEH CASA OSINT CTF write-up.
 
 ## 📄 Write-up
 
